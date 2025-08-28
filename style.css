@@ -1,0 +1,38 @@
+.headtitr{
+    background-color: brown;
+    color: white;
+    text-align: center;
+    border: 2px solid gold;
+    border-radius: 15px;
+    font-size: 35px;
+}
+.navigation{
+    text-align: center;
+    margin-top: 15px;
+
+}
+.navigation a{
+    text-decoration: none;
+    font-size: 25px;
+    margin: 10px;
+    color: black;
+    border: 1px solid gold;
+    padding: 10px;
+    background-color: rgb(125, 140, 220);
+    border-radius: 20px;
+}
+a:hover{
+    background-color: rgb(100, 143, 16);
+}
+.picmain{
+    text-align: center;
+}
+.picmain img{
+    width: 300px;
+    border-radius: 20px;
+    margin: 0 auto;
+    padding: 10px;
+}
+p{
+    text-align: justify;
+}
